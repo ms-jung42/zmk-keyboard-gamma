@@ -11,6 +11,8 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
+      # ZMK main (Zephyr 4.1, LVGL 9), pinned. No release newer than v0.3.0 exists yet.
+      revision: 08a86e6690e06399334f8f52eca558ff12a09fbd
       import: app/west.yml
     # nice!view layout module + editor (status relay, landscape/portrait screen)
     - name: nice-view-layout-editor

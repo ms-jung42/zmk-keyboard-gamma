@@ -11,6 +11,20 @@ GitHub → Load with owner `ms-jung42`, repo `zmk-keyboard-gamma`, layout file
 `config/boards/shields/gamma/nvl_layout.dtsi`. Commit, and Actions builds new
 firmware. Flash the **left half** to see a layout change.
 
+## What to flash when
+
+The dongle is the central: it runs the keymap and sends status to the halves.
+The left half draws the screen.
+
+| You changed | Flash |
+|---|---|
+| keymap, combos, behaviors (`config/gamma.keymap`) | dongle |
+| display layout (`nvl_layout.dtsi`) | left half |
+| layer names the screen shows | left half (they're in the layout's `layer-names`; without that list they'd come from the keymap and need dongle + left) |
+| `gamma_dongle.conf` | dongle |
+| a half's own `.conf` / `.overlay` (pins, encoder) | that half |
+| ZMK version or the nice!view module | all three |
+
 ## What is wired up here
 
 | File | Role |
