@@ -4,12 +4,18 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: ms-jung42
+      url-base: https://github.com/ms-jung42
     # Additional modules containing boards/shields/custom code can be listed here as well
     # See https://docs.zephyrproject.org/3.2.0/develop/west/manifest.html#projects
   projects:
     - name: zmk
       remote: zmkfirmware
       import: app/west.yml
+    # nice!view layout module + editor (status relay, landscape/portrait screen)
+    - name: nice-view-layout-editor
+      remote: ms-jung42
+      revision: main
   self:
     path: config
     

@@ -1,10 +1,13 @@
 #include <dt-bindings/zmk/matrix_transform.h>
+// Receiver for the dongle's status relay to the nice!view (nice-view-layout-editor module)
+#include <behaviors/nvl_sync.dtsi>
 
 / {
     chosen {
         zmk,kscan = &kscan0;
         zmk,matrix_transform = &default_transform;
     };
+
 
     default_transform: keymap_transform_0 {
         compatible = "zmk,matrix-transform";
