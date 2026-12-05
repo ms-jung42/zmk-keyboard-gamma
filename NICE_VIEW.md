@@ -37,8 +37,9 @@ The left half draws the screen.
 | `gamma_left.conf` | `CONFIG_NVL_SCREEN=y`, stock widget off |
 | `gamma_right.conf` | `CONFIG_NVL_HALF_RIGHT=y` (receives status, no screen) |
 
-`rotate-180;` in the layout is set because the display is mounted with its pins
-on the left. If the picture is upside down, untick "Flip 180°" in the editor.
+The layout has no `rotate-180;`: unflipped landscape already has the pins on
+the left, as your display is mounted. If the picture is ever upside down, tick
+"Flip 180°" in the editor.
 
 Custom widgets for this keyboard would go in `config/nvl_widgets/` (C and JS);
 see the module's CUSTOM_WIDGETS.md. To make animations react to right-half
