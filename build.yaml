@@ -24,6 +24,6 @@ include:
   - board: nice_nano//zmk
     shield: gamma_left nice_view
   - board: nice_nano//zmk
-    shield: gamma_right nice_view
+    shield: gamma_right
   - board: nice_nano//zmk
     shield: settings_reset
