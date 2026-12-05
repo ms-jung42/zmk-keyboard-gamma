@@ -15,7 +15,8 @@ manifest:
     # nice!view layout module + editor (status relay, landscape/portrait screen)
     - name: nice-view-layout-editor
       remote: ms-jung42
-      revision: main
+      # last module commit that supports ZMK v0.3 (newer ones need ZMK main)
+      revision: 17356abb07b53acb4a207891c530b0b4ea29d840
   self:
     path: config
     
