@@ -26,7 +26,7 @@ firmware. Flash the **left half** to see a layout change.
   also leaves the layer.
 - **Modifier panel** (bottom right, `C S A W` = Ctrl, Shift, Alt, Win):
   inverted while held, outlined while a sticky key is armed (your F / J hold
-  gives a sticky Ctrl; holding **E** gives Alt and inverts the A).
+  gives a sticky Ctrl).
 
 ## What to flash when
 
