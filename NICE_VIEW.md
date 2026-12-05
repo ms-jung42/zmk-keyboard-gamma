@@ -2,7 +2,8 @@
 
 The left half's nice!view shows a landscape status screen: active layer, the
 dongle's output (USB or BT profile and host connection), caps lock, and battery
-and link state for both halves. The code and the editor live in
+and link state for both halves, with a lightning bolt while a half charges and a
+check when it's full on USB. The code and the editor live in
 [ms-jung42/nice-view-layout-editor](https://github.com/ms-jung42/nice-view-layout-editor),
 pulled in through `config/west.yml`.
 
@@ -36,6 +37,7 @@ The left half draws the screen.
 | `gamma_dongle.conf` | `CONFIG_NVL_STATUS_SYNC=y` plus battery fetching and HID indicators |
 | `gamma_left.conf` | `CONFIG_NVL_SCREEN=y`, stock widget off |
 | `gamma_right.conf` | `CONFIG_NVL_HALF_RIGHT=y` (receives status, no screen) |
+| `gamma_left.overlay` / `gamma_right.overlay` / `gamma_dongle.overlay` | `#include <nvl/power_*.dtsi>`: each half senses USB power and forwards it to the dongle (input-split), for the charging bolt |
 
 The layout has no `rotate-180;`: unflipped landscape already has the pins on
 the left, as your display is mounted. If the picture is ever upside down, tick

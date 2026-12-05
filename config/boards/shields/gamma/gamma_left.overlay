@@ -1,5 +1,6 @@
 #include "gamma.dtsi" // Notice that the main dtsi files are included in the overlay.
 #include "nvl_layout.dtsi" // nice!view layout, edit at https://ms-jung42.github.io/nice-view-layout-editor/
+#include <nvl/power_left.dtsi> // USB power -> charging bolt on the screen
 
 &kscan0 {
 row-gpios
