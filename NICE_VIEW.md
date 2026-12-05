@@ -21,6 +21,9 @@ firmware. Flash the **left half** to see a layout change.
   LANG1, so Korean/English switching works over Moonlight streaming. The
   screen's title reads MOONLIGHT (it stays the top layer while on, so it also
   shows while you hold NUMPAD or WASD).
+- **Right encoder press:** tap = mute. Double tap = Ctrl+Alt+Del and the
+  ENCODER layer: turn the right encoder for up/down, press it for Enter, which
+  also leaves the layer.
 - **Modifier panel** (bottom right, `C S A W` = Ctrl, Shift, Alt, Win):
   inverted while held, outlined while a sticky key is armed (your F / J hold
   gives a sticky Ctrl; holding **E** gives Alt and inverts the A).
