@@ -240,6 +240,18 @@
             bindings = <&kp ENTER>, <&kp ESCAPE>;
         };
 
+        layer_on: layer_on {
+            compatible = "zmk,behavior-toggle-layer";
+            #binding-cells = <1>;
+            toggle-mode = "on";
+        };
+
+        layer_off: layer_off {
+            compatible = "zmk,behavior-toggle-layer";
+            #binding-cells = <1>;
+            toggle-mode = "off";
+        };
+
         // Right encoder press: tap = mute, double tap = Ctrl+Alt+Del and
         // the encoder layer (turn = up/down through the menu, press = Enter).
         enc_press: enc_press {
@@ -312,13 +324,13 @@
         cad_enc: cad_enc {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LC(LA(DELETE)) &tog_on 4>;
+            bindings = <&kp LC(LA(DELETE)) &layer_on 4>;
         };
 
         enter_exit: enter_exit {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp ENTER &tog_off 4>;
+            bindings = <&kp ENTER &layer_off 4>;
         };
     };
 
