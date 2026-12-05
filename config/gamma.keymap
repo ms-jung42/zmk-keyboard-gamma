@@ -226,18 +226,6 @@
             bindings = <&kp ENTER>, <&kp ESCAPE>;
         };
 
-        layer_on: layer_on {
-            compatible = "zmk,behavior-toggle-layer";
-            #binding-cells = <1>;
-            toggle-mode = "on";
-        };
-
-        layer_off: layer_off {
-            compatible = "zmk,behavior-toggle-layer";
-            #binding-cells = <1>;
-            toggle-mode = "off";
-        };
-
         // Letter key that becomes a modifier when held (E = Alt).
         // Hold past 280 ms for the modifier. Typing fast (a key within 150 ms
         // before) always gives the letter; tap then hold within 200 ms repeats it.
@@ -305,7 +293,7 @@
         cycletab: cycletab {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LC(LA(TAB)) &layer_on 4>;
+            bindings = <&kp LC(LA(TAB)) &tog 4>;
             label = "CYCLETAB";
         };
 
@@ -315,7 +303,7 @@
             bindings =
                 <&mt ESC ENTER>,
                 <&macro_pause_for_release>,
-                <&layer_off 4>,
+                <&tog 4>,
                 <&macro_release>;
 
             label = "CYCLETAB_ESC";
@@ -324,13 +312,13 @@
         cad_enc: cad_enc {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LC(LA(DELETE)) &layer_on 4>;
+            bindings = <&kp LC(LA(DELETE)) &tog 4>;
         };
 
         enter_exit: enter_exit {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp ENTER &layer_off 4>;
+            bindings = <&kp ENTER &tog 4>;
         };
     };
 
