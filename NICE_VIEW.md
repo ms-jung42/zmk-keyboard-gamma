@@ -12,6 +12,19 @@ GitHub → Load with owner `ms-jung42`, repo `zmk-keyboard-gamma`, layout file
 `config/boards/shields/gamma/nvl_layout.dtsi`. Commit, and Actions builds new
 firmware. Flash the **left half** to see a layout change.
 
+## Keymap features the screen shows
+
+- **Caps Lock:** hold **Esc** (bottom right of the right half) past 150 ms to
+  toggle Caps Lock; a tap is still Esc. CAPS lights up on the screen.
+- **Moonlight layer:** **F3 + F7** (the innermost top keys of each half)
+  toggles it. While it's on, the K + thumb combo sends **Right Alt** instead of
+  LANG1, so Korean/English switching works over Moonlight streaming. The
+  screen's title reads MOONLIGHT (it stays the top layer while on, so it also
+  shows while you hold NUMPAD or WASD).
+- **Modifier panel** (bottom right, `C S A W` = Ctrl, Shift, Alt, Win):
+  inverted while held, outlined while a sticky key is armed (your F / J hold
+  gives a sticky Ctrl).
+
 ## What to flash when
 
 The dongle is the central: it runs the keymap and sends status to the halves.

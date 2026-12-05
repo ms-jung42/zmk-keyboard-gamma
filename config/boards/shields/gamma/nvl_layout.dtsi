@@ -6,7 +6,7 @@
 / {
     nvl_layout {
         compatible = "zmk,nvl-layout";
-        layer-names = "BASE", "NUMPAD", "WASD", "BT", "ENCODER";
+        layer-names = "BASE", "NUMPAD", "WASD", "BT", "ENCODER", "MOONLIGHT";
 
         title {
             widget = "layer";
@@ -129,14 +129,13 @@
             inverse;
         };
 
-        name {
-            widget = "text";
+        mods {
+            widget = "mods";
             x = <98>;
             y = <52>;
             w = <60>;
             h = <16>;
             align = "right";
-            text = "GAMMA";
         };
     };
 };
