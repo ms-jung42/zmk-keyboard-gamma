@@ -305,7 +305,7 @@
         cycletab: cycletab {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LC(LA(TAB)) &tog 4>;
+            bindings = <&kp LC(LA(TAB)) &layer_on 4>;
             label = "CYCLETAB";
         };
 
@@ -315,7 +315,7 @@
             bindings =
                 <&mt ESC ENTER>,
                 <&macro_pause_for_release>,
-                <&tog 4>,
+                <&layer_off 4>,
                 <&macro_release>;
 
             label = "CYCLETAB_ESC";
