@@ -1,0 +1,13 @@
+/*
+ * Applied to every build with the nice_view shield (here only the left half),
+ * after ZMK's own nice_view overlay.
+ *
+ * ZMK flips the panel's polarity (VCOM) every 33 ms, about 15 full cycles a
+ * second. With an image burnt in from ZMK v0.3 (which never flipped it), the
+ * ghost shows on every other flip and blinks visibly. Flipping every 10 ms
+ * (about 50 cycles a second) is too fast to see. Costs a few more wake-ups of
+ * the left half; set it back to 33 once the ghost has faded.
+ */
+&nice_view {
+    serial-vcom-interval = <10>;
+};
